@@ -3,7 +3,7 @@ module tests
 go 1.25.0
 
 require (
-	github.com/elliotchance/phpserialize v1.4.0
+	github.com/elliotchance/phpserialize v1.4.1
 	github.com/fatih/color v1.19.0
 	github.com/sergi/go-diff v1.4.5
 	github.com/stretchr/testify v1.12.1
